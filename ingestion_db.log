@@ -1,0 +1,238 @@
+2026-07-08 12:28:45,658 - INFO - Ingesting begin_inventory.csv
+2026-07-08 12:28:45,658 - INFO - Shape : (206529, 9)
+2026-07-08 12:28:48,989 - INFO - Ingesting end_inventory.csv
+2026-07-08 12:28:48,989 - INFO - Shape : (224489, 9)
+2026-07-08 12:28:58,853 - INFO - Ingesting purchases.csv
+2026-07-08 12:28:58,853 - INFO - Shape : (2372474, 16)
+2026-07-08 12:29:58,436 - INFO - Ingesting purchase_prices.csv
+2026-07-08 12:29:58,436 - INFO - Shape : (12261, 9)
+2026-07-08 12:30:25,541 - INFO - Ingesting sales.csv
+2026-07-08 12:30:25,541 - INFO - Shape : (12825363, 14)
+2026-07-08 12:35:52,298 - INFO - Ingesting vendor_invoice.csv
+2026-07-08 12:35:52,298 - INFO - Shape : (5543, 10)
+2026-07-08 12:35:52,549 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-08 12:35:52,550 - INFO - Total Time Taken: 7.12 minutes
+2026-07-08 12:35:53,166 - INFO - Ingesting begin_inventory.csv
+2026-07-08 12:35:53,166 - INFO - Shape : (206529, 9)
+2026-07-08 12:35:57,194 - INFO - Ingesting end_inventory.csv
+2026-07-08 12:35:57,195 - INFO - Shape : (224489, 9)
+2026-07-08 12:36:08,817 - INFO - Ingesting purchases.csv
+2026-07-08 12:36:08,817 - INFO - Shape : (2372474, 16)
+2026-07-08 12:37:16,340 - INFO - Ingesting purchase_prices.csv
+2026-07-08 12:37:16,340 - INFO - Shape : (12261, 9)
+2026-07-08 12:37:44,045 - INFO - Ingesting sales.csv
+2026-07-08 12:37:44,045 - INFO - Shape : (12825363, 14)
+2026-07-08 12:42:50,295 - INFO - Ingesting vendor_invoice.csv
+2026-07-08 12:42:50,297 - INFO - Shape : (5543, 10)
+2026-07-08 12:42:50,430 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-08 12:42:50,431 - INFO - Total Time Taken: 6.96 minutes
+2026-07-08 12:42:50,899 - INFO - Ingesting begin_inventory.csv
+2026-07-08 12:42:50,899 - INFO - Shape : (206529, 9)
+2026-07-08 12:42:54,136 - INFO - Ingesting end_inventory.csv
+2026-07-08 12:42:54,137 - INFO - Shape : (224489, 9)
+2026-07-08 12:43:03,799 - INFO - Ingesting purchases.csv
+2026-07-08 12:43:03,800 - INFO - Shape : (2372474, 16)
+2026-07-08 12:44:01,431 - INFO - Ingesting purchase_prices.csv
+2026-07-08 12:44:01,431 - INFO - Shape : (12261, 9)
+2026-07-08 12:44:26,543 - INFO - Ingesting sales.csv
+2026-07-08 12:44:26,543 - INFO - Shape : (12825363, 14)
+2026-07-08 12:49:35,565 - INFO - Ingesting vendor_invoice.csv
+2026-07-08 12:49:35,565 - INFO - Shape : (5543, 10)
+2026-07-08 12:49:35,716 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-08 12:49:35,716 - INFO - Total Time Taken: 6.75 minutes
+2026-07-08 13:30:19,467 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-08 13:30:19,472 - WARNING - No such comm: dd0f4add-1971-46a3-ae0b-2faeff353fd6
+2026-07-08 13:58:36,799 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-08 13:58:36,801 - WARNING - No such comm: 87c93651-f9d5-469c-b477-853cd31f167f
+2026-07-08 15:06:50,395 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-08 15:06:50,398 - WARNING - No such comm: 378b018d-9117-46e5-8370-7c699ff00345
+2026-07-09 14:52:11,595 - INFO - Ingesting begin_inventory.csv
+2026-07-09 14:52:11,597 - INFO - Shape : (206529, 9)
+2026-07-09 14:52:15,231 - INFO - Ingesting end_inventory.csv
+2026-07-09 14:52:15,231 - INFO - Shape : (224489, 9)
+2026-07-09 14:55:19,603 - INFO - Ingesting purchases.csv
+2026-07-09 14:55:19,604 - INFO - Shape : (2372474, 16)
+2026-07-09 14:56:22,757 - INFO - Ingesting purchase_prices.csv
+2026-07-09 14:56:22,757 - INFO - Shape : (12261, 9)
+2026-07-09 14:56:49,454 - INFO - Ingesting sales.csv
+2026-07-09 14:56:49,454 - INFO - Shape : (12825363, 14)
+2026-07-09 15:01:57,697 - INFO - Ingesting vendor_invoice.csv
+2026-07-09 15:01:57,698 - INFO - Shape : (5543, 10)
+2026-07-09 15:01:57,833 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-09 15:01:57,833 - INFO - Total Time Taken: 9.78 minutes
+2026-07-09 15:01:57,913 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 15:01:57,915 - WARNING - No such comm: 0042f984-c192-4148-885c-1d7ac70efb99
+2026-07-09 15:09:28,012 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 15:09:28,015 - WARNING - No such comm: cfea45fb-749e-4a2d-8c52-9506c436654e
+2026-07-09 15:23:25,083 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 15:23:25,087 - WARNING - No such comm: aece9a0e-bae2-4f1d-92c6-9c1fce758a2e
+2026-07-09 15:25:27,992 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 15:25:27,994 - WARNING - No such comm: 500cb6f6-920e-4707-94a8-02746c350e92
+2026-07-09 15:30:03,983 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 15:30:03,987 - WARNING - No such comm: ddc9803f-62c5-46dc-ab85-3ee43aab3410
+2026-07-09 16:39:27,817 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 16:39:27,822 - WARNING - No such comm: ae3a16a7-6cac-4ac7-b187-e1fcb1ec8333
+2026-07-09 16:54:26,872 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 16:54:26,876 - WARNING - No such comm: c8ed7e76-70e8-417f-b19d-f8e1a0d2b33c
+2026-07-09 19:58:08,256 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 19:58:08,259 - WARNING - No such comm: d85fdb02-1423-4210-bd30-4fa9028e7405
+2026-07-09 20:12:49,480 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 20:12:49,482 - WARNING - No such comm: b424baae-425e-46fb-bf54-b7565f493b33
+2026-07-09 20:24:06,903 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 20:24:06,905 - WARNING - No such comm: ee78c345-f4c4-425a-b999-44c8a6f6f26f
+2026-07-09 21:01:54,667 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 21:01:54,671 - WARNING - No such comm: 67caa7a5-d4c8-4e64-8ae4-52dcc5d7d219
+2026-07-09 23:18:16,193 - INFO - Ingesting begin_inventory.csv
+2026-07-09 23:18:16,194 - INFO - Shape : (206529, 9)
+2026-07-09 23:18:19,446 - INFO - Ingesting end_inventory.csv
+2026-07-09 23:18:19,446 - INFO - Shape : (224489, 9)
+2026-07-09 23:18:29,367 - INFO - Ingesting purchases.csv
+2026-07-09 23:18:29,367 - INFO - Shape : (2372474, 16)
+2026-07-09 23:19:28,598 - INFO - Ingesting purchase_prices.csv
+2026-07-09 23:19:28,598 - INFO - Shape : (12261, 9)
+2026-07-09 23:19:55,174 - INFO - Ingesting sales.csv
+2026-07-09 23:19:55,175 - INFO - Shape : (12825363, 14)
+2026-07-09 23:25:55,691 - INFO - Ingesting vendor_invoice.csv
+2026-07-09 23:25:55,692 - INFO - Shape : (5543, 10)
+2026-07-09 23:25:55,889 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-09 23:25:55,890 - INFO - Total Time Taken: 7.67 minutes
+2026-07-09 23:25:56,443 - INFO - Ingesting begin_inventory.csv
+2026-07-09 23:25:56,443 - INFO - Shape : (206529, 9)
+2026-07-09 23:26:00,223 - INFO - Ingesting end_inventory.csv
+2026-07-09 23:26:00,223 - INFO - Shape : (224489, 9)
+2026-07-09 23:26:11,149 - INFO - Ingesting purchases.csv
+2026-07-09 23:26:11,149 - INFO - Shape : (2372474, 16)
+2026-07-09 23:27:20,204 - INFO - Ingesting purchase_prices.csv
+2026-07-09 23:27:20,206 - INFO - Shape : (12261, 9)
+2026-07-09 23:27:48,062 - INFO - Ingesting sales.csv
+2026-07-09 23:27:48,062 - INFO - Shape : (12825363, 14)
+2026-07-09 23:32:47,871 - INFO - Ingesting vendor_invoice.csv
+2026-07-09 23:32:47,872 - INFO - Shape : (5543, 10)
+2026-07-09 23:32:47,987 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-09 23:32:47,987 - INFO - Total Time Taken: 6.87 minutes
+2026-07-09 23:32:48,040 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 23:32:48,055 - WARNING - No such comm: 957f6751-0893-4abf-a7d8-085c132df957
+2026-07-09 23:34:28,542 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-09 23:34:28,546 - WARNING - No such comm: e3662e81-fcf1-401b-a017-6bfec3ff91a0
+2026-07-10 01:09:46,807 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-10 01:09:46,810 - WARNING - No such comm: 421ed930-5d26-49af-a1af-8a17975ad24a
+2026-07-10 02:00:11,065 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-10 02:00:11,066 - WARNING - No such comm: 21117b8d-262e-400a-a00d-0e800e94390a
+2026-07-11 05:20:01,683 - INFO - Ingesting begin_inventory.csv
+2026-07-11 05:20:01,684 - INFO - Shape : (206529, 9)
+2026-07-11 05:20:05,267 - INFO - Ingesting end_inventory.csv
+2026-07-11 05:20:05,267 - INFO - Shape : (224489, 9)
+2026-07-11 05:20:15,611 - INFO - Ingesting purchases.csv
+2026-07-11 05:20:15,612 - INFO - Shape : (2372474, 16)
+2026-07-11 05:21:13,074 - INFO - Ingesting purchase_prices.csv
+2026-07-11 05:21:13,075 - INFO - Shape : (12261, 9)
+2026-07-11 05:21:38,128 - INFO - Ingesting sales.csv
+2026-07-11 05:21:38,128 - INFO - Shape : (12825363, 14)
+2026-07-11 05:42:06,032 - INFO - Ingesting vendor_invoice.csv
+2026-07-11 05:42:06,033 - INFO - Shape : (5543, 10)
+2026-07-11 05:42:06,209 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-11 05:42:06,209 - INFO - Total Time Taken: 22.08 minutes
+2026-07-11 05:42:20,446 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 05:42:20,450 - WARNING - No such comm: 3ec42fd1-18fb-49fd-80c9-87f2a273ed18
+2026-07-11 06:35:31,568 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 06:35:31,571 - WARNING - No such comm: 7e47bdea-8643-4c81-8528-fcf6ee7dd06c
+2026-07-11 10:02:58,146 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 10:02:58,151 - WARNING - No such comm: f813b2b1-fea9-492e-934d-9246c58a22f6
+2026-07-11 10:13:30,723 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 10:13:30,729 - WARNING - No such comm: 91c5a7e9-bc16-4bbe-8c7a-25873e97c925
+2026-07-11 14:40:22,217 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 14:40:22,219 - WARNING - No such comm: 6241e43e-5d49-48a2-b914-701aa6eb254d
+2026-07-11 14:50:27,207 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 14:50:27,208 - WARNING - No such comm: 2e685654-83b3-422b-b1f1-c9d681cd70c3
+2026-07-11 15:02:48,156 - INFO - Ingesting begin_inventory.csv
+2026-07-11 15:02:48,157 - INFO - Shape : (206529, 9)
+2026-07-11 15:02:51,183 - INFO - Ingesting end_inventory.csv
+2026-07-11 15:02:51,184 - INFO - Shape : (224489, 9)
+2026-07-11 15:03:00,696 - INFO - Ingesting purchases.csv
+2026-07-11 15:03:00,697 - INFO - Shape : (2372474, 16)
+2026-07-11 15:04:01,796 - INFO - Ingesting purchase_prices.csv
+2026-07-11 15:04:01,796 - INFO - Shape : (12261, 9)
+2026-07-11 15:04:27,749 - INFO - Ingesting sales.csv
+2026-07-11 15:04:27,749 - INFO - Shape : (12825363, 14)
+2026-07-11 15:09:34,093 - INFO - Ingesting vendor_invoice.csv
+2026-07-11 15:09:34,093 - INFO - Shape : (5543, 10)
+2026-07-11 15:09:34,226 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-11 15:09:34,226 - INFO - Total Time Taken: 6.77 minutes
+2026-07-11 15:27:43,444 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 15:27:43,449 - WARNING - No such comm: 5f37b110-f59a-4674-bb92-d11b8697b497
+2026-07-11 15:57:56,810 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 15:57:56,812 - WARNING - No such comm: d51a49f8-1df4-42b3-b062-beef5230984c
+2026-07-11 16:36:50,258 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 16:36:50,261 - WARNING - No such comm: 8b13e4b3-fb76-461c-b259-3ab279244aed
+2026-07-11 16:53:51,183 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 16:53:51,185 - WARNING - No such comm: 568e5536-c4d8-4dd9-b176-fdc991117b3e
+2026-07-11 16:59:53,132 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 16:59:53,136 - WARNING - No such comm: d95d0e74-6d8e-41fa-9930-3c95ca934b06
+2026-07-11 17:11:06,248 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 17:11:06,253 - WARNING - No such comm: f1cb023b-7c20-482e-a8d3-d6710598ba87
+2026-07-11 17:25:53,442 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 17:25:53,445 - WARNING - No such comm: c7995feb-cb4b-4885-a245-6655c045cd85
+2026-07-11 17:44:12,121 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 17:44:12,126 - WARNING - No such comm: b486c1a1-9d6b-4c45-9a7d-57c497a05df5
+2026-07-11 18:03:37,625 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-11 18:03:37,630 - WARNING - No such comm: dcc4e006-e601-436e-9a35-0a64b924201a
+2026-07-13 14:46:58,945 - INFO - Ingesting begin_inventory.csv
+2026-07-13 14:46:58,947 - INFO - Shape : (206529, 9)
+2026-07-13 14:47:03,233 - INFO - Ingesting end_inventory.csv
+2026-07-13 14:47:03,233 - INFO - Shape : (224489, 9)
+2026-07-13 14:47:16,950 - INFO - Ingesting purchases.csv
+2026-07-13 14:47:16,951 - INFO - Shape : (2372474, 16)
+2026-07-13 14:48:37,552 - INFO - Ingesting purchase_prices.csv
+2026-07-13 14:48:37,552 - INFO - Shape : (12261, 9)
+2026-07-13 14:49:11,331 - INFO - Ingesting sales.csv
+2026-07-13 14:49:11,332 - INFO - Shape : (12825363, 14)
+2026-07-13 14:57:44,616 - INFO - Ingesting vendor_invoice.csv
+2026-07-13 14:57:44,621 - INFO - Shape : (5543, 10)
+2026-07-13 14:57:44,934 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-13 14:57:44,935 - INFO - Total Time Taken: 10.77 minutes
+2026-07-13 15:03:47,996 - INFO - Ingesting begin_inventory.csv
+2026-07-13 15:03:47,997 - INFO - Shape : (206529, 9)
+2026-07-13 15:03:51,644 - INFO - Ingesting end_inventory.csv
+2026-07-13 15:03:51,645 - INFO - Shape : (224489, 9)
+2026-07-13 15:04:04,006 - INFO - Ingesting purchases.csv
+2026-07-13 15:04:04,006 - INFO - Shape : (2372474, 16)
+2026-07-13 15:05:18,656 - INFO - Ingesting purchase_prices.csv
+2026-07-13 15:05:18,656 - INFO - Shape : (12261, 9)
+2026-07-13 15:05:52,934 - INFO - Ingesting sales.csv
+2026-07-13 15:05:52,935 - INFO - Shape : (12825363, 14)
+2026-07-13 15:12:06,008 - INFO - Ingesting vendor_invoice.csv
+2026-07-13 15:12:06,009 - INFO - Shape : (5543, 10)
+2026-07-13 15:12:06,228 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-13 15:12:06,228 - INFO - Total Time Taken: 8.31 minutes
+2026-07-13 15:56:26,535 - INFO - Ingesting begin_inventory.csv
+2026-07-13 15:56:26,535 - INFO - Shape : (206529, 9)
+2026-07-13 15:56:30,642 - INFO - Ingesting end_inventory.csv
+2026-07-13 15:56:30,642 - INFO - Shape : (224489, 9)
+2026-07-13 15:56:42,793 - INFO - Ingesting purchases.csv
+2026-07-13 15:56:42,794 - INFO - Shape : (2372474, 16)
+2026-07-13 15:57:54,371 - INFO - Ingesting purchase_prices.csv
+2026-07-13 15:57:54,372 - INFO - Shape : (12261, 9)
+2026-07-13 15:58:26,574 - INFO - Ingesting sales.csv
+2026-07-13 15:58:26,575 - INFO - Shape : (12825363, 14)
+2026-07-13 16:04:57,572 - INFO - Ingesting vendor_invoice.csv
+2026-07-13 16:04:57,574 - INFO - Shape : (5543, 10)
+2026-07-13 16:04:57,735 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-13 16:04:57,736 - INFO - Total Time Taken: 8.53 minutes
+2026-07-13 16:47:10,996 - INFO - Ingesting begin_inventory.csv
+2026-07-13 16:47:10,997 - INFO - Shape : (206529, 9)
+2026-07-13 16:47:14,887 - INFO - Ingesting end_inventory.csv
+2026-07-13 16:47:14,888 - INFO - Shape : (224489, 9)
+2026-07-13 16:47:25,448 - INFO - Ingesting purchases.csv
+2026-07-13 16:47:25,449 - INFO - Shape : (2372474, 16)
+2026-07-13 16:48:26,334 - INFO - Ingesting purchase_prices.csv
+2026-07-13 16:48:26,334 - INFO - Shape : (12261, 9)
+2026-07-13 16:48:54,083 - INFO - Ingesting sales.csv
+2026-07-13 16:48:54,083 - INFO - Shape : (12825363, 14)
+2026-07-13 16:54:34,403 - INFO - Ingesting vendor_invoice.csv
+2026-07-13 16:54:34,404 - INFO - Shape : (5543, 10)
+2026-07-13 16:54:34,556 - INFO - ---------------- Ingestion Complete ----------------
+2026-07-13 16:54:34,556 - INFO - Total Time Taken: 7.40 minutes
+2026-07-13 16:54:34,700 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-13 16:54:34,704 - ERROR - No such comm target registered: jupyter.widget.control
+2026-07-13 16:54:34,824 - WARNING - No such comm: 38e902e0-f3c6-4533-8897-e7c60a8f7ccf
+2026-07-13 16:54:34,828 - WARNING - No such comm: 9f2a86e6-f6c2-4e79-9fe5-3dca7a759ca3
